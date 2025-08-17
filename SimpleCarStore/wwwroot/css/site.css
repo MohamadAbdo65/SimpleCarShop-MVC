@@ -1,0 +1,136 @@
+﻿/* general page */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9fafb;
+    margin: 0;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    background: linear-gradient(to right, #2563eb, #1ac17d); /* تدرج من وردي لأحمر */
+    -webkit-background-clip: text; /* يخلي التدرج يظهر كنص */
+    -webkit-text-fill-color: transparent; /* يخفي اللون الأصلي للنص */
+}
+
+/* car grid */
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.store-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.feature-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+    .feature-card h3 {
+        background: linear-gradient(to right, #2563eb, #1ac17d); /* تدرج من وردي لأحمر */
+        -webkit-background-clip: text; /* يخلي التدرج يظهر كنص */
+        -webkit-text-fill-color: transparent; /* يخفي اللون الأصلي للنص */
+    }
+
+.feature-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    background: linear-gradient(to right, #2563eb, #1ac17d); /* تدرج من وردي لأحمر */
+    -webkit-background-clip: text; /* يخلي التدرج يظهر كنص */
+    -webkit-text-fill-color: transparent; /* يخفي اللون الأصلي للنص */
+}
+
+
+/* car card */
+.car-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+    .car-card:hover {
+        transform: translateY(-6px);
+    }
+
+/* image */
+.car-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* card body */
+.car-body {
+    padding: 15px;
+}
+
+    .car-body h2 {
+        font-size: 1.25rem;
+        margin-bottom: 10px;
+        color: #222;
+    }
+
+    .car-body p {
+        margin: 6px 0;
+        color: #555;
+    }
+
+    .car-body .label {
+        font-weight: bold;
+        color: #333;
+    }
+
+/* button */
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 16px;
+    /*background-color: linear-gradient(to right, #2563eb, #1ac17d);*/
+    background: linear-gradient(to right, #259beb, #1b9fb8);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+    .btn:hover {
+        background-color: #1e40af;
+    }
+
+html, body {
+    height: 100%; /* نخلي الصفحة تاخد طول الشاشة */
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column; /* نخلي الصفحة مكونة من أعمدة (رأس + محتوى + فوتر) */
+    min-height: 100vh; /* vh = طول الشاشة بالكامل */
+}
+
+main {
+    flex: 1; /* يخلي الـ main يتمدد ويأخذ المساحة المتبقية */
+}
+
+footer {
+    background: #f1f1f1;
+    text-align: center;
+    padding: 10px 0;
+    color: #555;
+}

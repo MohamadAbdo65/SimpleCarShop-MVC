@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\MVC\\SimpleCarStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|d:\\programming\\mvc\\simplecarstore\\simplecarstore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|solutionrelative:simplecarstore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|d:\\programming\\mvc\\simplecarstore\\simplecarstore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|solutionrelative:simplecarstore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|d:\\programming\\mvc\\simplecarstore\\simplecarstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|solutionrelative:simplecarstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|d:\\programming\\mvc\\simplecarstore\\simplecarstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|solutionrelative:simplecarstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SimpleCarStore\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "SimpleCarStore\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T23:24:54.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SimpleCarStore\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SimpleCarStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:07:22.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SimpleCarStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SimpleCarStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T21:00:54.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "SimpleCarStore\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Programming\\MVC\\SimpleCarStore\\SimpleCarStore\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "SimpleCarStore\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAIwGgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-17T21:03:16.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
