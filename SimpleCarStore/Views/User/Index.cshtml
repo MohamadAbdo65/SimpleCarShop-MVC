@@ -1,0 +1,23 @@
+﻿@model List<SimpleCarStore.Models.User>
+
+
+@{
+    ViewData["Title"] = "Users";
+}
+
+<h1 class="page-title">Users</h1>
+
+<div class="user-list">
+    @foreach (var user in Model)
+    {
+
+        <div class="user-card">
+            <div class="user-body">
+                <h2>@user.Name</h2>
+                <p><span class="label">Email:</span> @user.Email</p>
+                <p><span class="label">City:</span> @user.City</p>
+                <a asp-action="Details" asp-route-id="@user.Id" class="btn">View Details</a>
+            </div>
+        </div>
+    }
+</div>

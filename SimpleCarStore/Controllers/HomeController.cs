@@ -16,7 +16,7 @@ namespace SimpleCarStore.Controllers
 
         public IActionResult Index()
         {
-            List<Car> allcars = _context.Cars.ToList(); 
+            List<Car> allcars = _context.Cars.Take(6).ToList(); 
 
             return View(allcars);
         }

@@ -1,0 +1,31 @@
+﻿.user-list {
+    display: flex;
+    flex-direction: column; /* يضع العناصر تحت بعض */
+    gap: 20px; /* مسافة بين الكروت */
+}
+
+.user-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+    .user-card h2 {
+        margin-top: 0;
+    }
+
+    .user-card .btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 6px 12px;
+        background: #2097ae;
+        color: white;
+        border-radius: 6px;
+        text-decoration: none;
+    }
+
+        .user-card .btn:hover {
+            background: #0056b3;
+        }

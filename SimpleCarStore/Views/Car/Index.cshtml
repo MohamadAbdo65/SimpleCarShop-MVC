@@ -1,0 +1,26 @@
+﻿@model List<SimpleCarStore.Models.Car>
+
+    @{
+    ViewData["Title"] = "Cars";
+}
+
+<h1 class="page-title">@ViewData["Title"]</h1>
+
+<div class="car-grid">
+    @foreach (var car in Model)
+    {
+        <div class="car-card">
+            <div class="car-image">
+                <img src="@car.ImageUrl" alt="@car.Name" />
+            </div>
+            <div class="car-body">
+                <h2>@car.Name</h2>
+                <p><span class="label">City:</span> @car.City</p>
+                <p><span class="label">Price:</span> $@car.price</p>
+                <p><span class="label">Kilometers:</span> @car.KMAmount km</p>
+                <p><span class="label">Color:</span> @car.Color</p>
+                <a asp-action="Details" asp-route-id="@car.Id" class="btn">View Details</a>
+            </div>
+        </div>
+    }
+</div>
