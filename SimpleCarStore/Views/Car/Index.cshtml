@@ -16,7 +16,7 @@
             <div class="car-body">
                 <h2>@car.Name</h2>
                 <p><span class="label">City:</span> @car.City</p>
-                <p><span class="label">Price:</span> $@car.price</p>
+                <p><span class="label">Price:</span> $@(car.price / 1000)K</p>
                 <p><span class="label">Kilometers:</span> @car.KMAmount km</p>
                 <p><span class="label">Color:</span> @car.Color</p>
                 <a asp-action="Details" asp-route-id="@car.Id" class="btn">View Details</a>

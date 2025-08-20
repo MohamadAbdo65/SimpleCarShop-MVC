@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using SimpleCarStore.Models;
 
 namespace SimpleCarStore.Controllers
@@ -9,14 +10,17 @@ namespace SimpleCarStore.Controllers
 
         public IActionResult Index()
         {
-            List<Car> allCars = _context.Cars.ToList();
+            List<Car> allCars = _context.Cars.OrderBy(c => c.CreatedAt).ToList();
 
             return View(allCars);
         }
 
         public IActionResult Details(int id)
         {
-            Car? car = _context.Cars.FirstOrDefault(c => c.Id == id);
+            Car? car = _context.Cars
+                .Include(c => c.User)
+                .FirstOrDefault(c => c.Id == id);
+                
             if (car == null)
             {
                 return NotFound();

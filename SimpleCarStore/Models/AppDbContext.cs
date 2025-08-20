@@ -15,6 +15,8 @@ namespace SimpleCarStore.Models
         public DbSet<Car> Cars { get; set; } = null!;
         public DbSet<User> Users { get; set; } = null!;
         public DbSet<Admin> Admins { get; set; } = null!;
+        public DbSet<Article> Articles { get; set; } = null!;
+        public DbSet<Brand> Brands { get; set; } = null!;
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {

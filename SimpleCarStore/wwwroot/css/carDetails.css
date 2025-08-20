@@ -1,0 +1,47 @@
+﻿.car-details-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 20px 0;
+}
+
+.car-image-details img {
+    width: 400px; /* حجم كبير للصورة */
+     height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.car-info {
+    flex: 1;
+}
+
+    .car-info h2 {
+        margin-top: 0;
+    }
+
+    .car-info p {
+        font-size: 1.1em;
+        margin: 8px 0;
+    }
+
+.actions {
+    margin-top: 20px;
+}
+
+    .actions .btn {
+        padding: 8px 15px;
+        margin-right: 10px;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}

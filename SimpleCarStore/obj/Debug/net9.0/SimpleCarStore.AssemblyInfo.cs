@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleCarStore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af0122f8ec55b043b46777fff3493d1afdbe4644")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2552fca6bb5cd613c053bc5bd4711e1baab83be1")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleCarStore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleCarStore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

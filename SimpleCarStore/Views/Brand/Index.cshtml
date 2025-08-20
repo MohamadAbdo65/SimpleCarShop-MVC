@@ -1,0 +1,30 @@
+﻿@model List<Brand> 
+
+@{
+        ViewData["Title"] = "Brands";
+}
+
+@{
+    foreach (var item in Model)
+    {
+        <img src=@item.IconURL alt=@item.Name class="Brand-Icon"
+         onclick="window.location.href='@Url.Action("CarsOfBrand", "Brand", new { id = item.Id })'" />
+
+        <style>
+            .Brand-Icon
+            {
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+                padding: 10px;
+                margin: 10px;
+            }
+            
+            .Brand-Icon:hover {
+                transform: scale(1.1);
+                transition: transform 0.3s ease;
+            }
+
+        </style>
+    }
+}

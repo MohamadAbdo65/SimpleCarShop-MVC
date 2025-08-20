@@ -1,6 +1,8 @@
+wwwroot\css\carDetails.css
 wwwroot\css\site.css
 wwwroot\css\user.css
 wwwroot\favicon.ico
+wwwroot\images\404.png
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
@@ -119,3 +121,4 @@ D:\Programming\MVC\SimpleCarStore\SimpleCarStore\wwwroot\lib\jquery\dist\jquery.
 D:\Programming\MVC\SimpleCarStore\SimpleCarStore\wwwroot\lib\jquery\dist\jquery.min.map
 D:\Programming\MVC\SimpleCarStore\SimpleCarStore\wwwroot\lib\jquery\LICENSE.txt
 D:\Programming\MVC\SimpleCarStore\SimpleCarStore\wwwroot\css\user.css
+D:\Programming\MVC\SimpleCarStore\SimpleCarStore\wwwroot\css\carDetails.css

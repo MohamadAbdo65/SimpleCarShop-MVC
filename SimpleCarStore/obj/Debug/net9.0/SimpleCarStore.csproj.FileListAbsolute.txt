@@ -330,3 +330,4 @@ D:\Programming\MVC\SimpleCarStore\SimpleCarStore\bin\Debug\net9.0\tr\Microsoft.C
 D:\Programming\MVC\SimpleCarStore\SimpleCarStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
 D:\Programming\MVC\SimpleCarStore\SimpleCarStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
 D:\Programming\MVC\SimpleCarStore\SimpleCarStore\obj\Debug\net9.0\compressed\fs61tg0pu6-7yoq8m3w14.gz
+D:\Programming\MVC\SimpleCarStore\SimpleCarStore\obj\Debug\net9.0\compressed\ojsynmjqfv-wrpm81if6o.gz

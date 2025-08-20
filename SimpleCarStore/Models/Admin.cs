@@ -11,5 +11,8 @@ namespace SimpleCarStore.Models
         [ForeignKey("UserId")]
         [InverseProperty("Admin")]
         public virtual User User { get; set; } = null!;
+
+        [InverseProperty("Admin")]
+        public virtual ICollection<Article> Articles { get; set; } = new List<Article>();
     }
 }
