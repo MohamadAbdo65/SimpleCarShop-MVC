@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AliBaba Academy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d41ea642c2cce29eb9439b7158d94312b0136e7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+00946395ed85aefab6aedde7af3f17c97a0586a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("AliBaba Academy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AliBaba Academy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

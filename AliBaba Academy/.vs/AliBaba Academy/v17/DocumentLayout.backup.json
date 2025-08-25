@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Programming\\MVC\\MVC Projects\\AliBaba Academy\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0BA423-BF56-B03E-C367-5CC16F5ECFBD}|AliBaba Academy\\AliBaba Academy.csproj|d:\\programming\\mvc\\mvc projects\\alibaba academy\\alibaba academy\\views\\instructor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E0BA423-BF56-B03E-C367-5CC16F5ECFBD}|AliBaba Academy\\AliBaba Academy.csproj|solutionrelative:alibaba academy\\views\\instructor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0BA423-BF56-B03E-C367-5CC16F5ECFBD}|AliBaba Academy\\AliBaba Academy.csproj|d:\\programming\\mvc\\mvc projects\\alibaba academy\\alibaba academy\\views\\instructor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E0BA423-BF56-B03E-C367-5CC16F5ECFBD}|AliBaba Academy\\AliBaba Academy.csproj|solutionrelative:alibaba academy\\views\\instructor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0BA423-BF56-B03E-C367-5CC16F5ECFBD}|AliBaba Academy\\AliBaba Academy.csproj|d:\\programming\\mvc\\mvc projects\\alibaba academy\\alibaba academy\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0BA423-BF56-B03E-C367-5CC16F5ECFBD}|AliBaba Academy\\AliBaba Academy.csproj|solutionrelative:alibaba academy\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +39,45 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Programming\\MVC\\MVC Projects\\AliBaba Academy\\AliBaba Academy\\Views\\Instructor\\Details.cshtml",
+              "RelativeDocumentMoniker": "AliBaba Academy\\Views\\Instructor\\Details.cshtml",
+              "ToolTip": "D:\\Programming\\MVC\\MVC Projects\\AliBaba Academy\\AliBaba Academy\\Views\\Instructor\\Details.cshtml",
+              "RelativeToolTip": "AliBaba Academy\\Views\\Instructor\\Details.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T21:41:13.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Programming\\MVC\\MVC Projects\\AliBaba Academy\\AliBaba Academy\\Views\\Instructor\\Index.cshtml",
+              "RelativeDocumentMoniker": "AliBaba Academy\\Views\\Instructor\\Index.cshtml",
+              "ToolTip": "D:\\Programming\\MVC\\MVC Projects\\AliBaba Academy\\AliBaba Academy\\Views\\Instructor\\Index.cshtml",
+              "RelativeToolTip": "AliBaba Academy\\Views\\Instructor\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T20:59:27.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "D:\\Programming\\MVC\\MVC Projects\\AliBaba Academy\\AliBaba Academy\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "AliBaba Academy\\Controllers\\InstructorController.cs",
+              "ToolTip": "D:\\Programming\\MVC\\MVC Projects\\AliBaba Academy\\AliBaba Academy\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "AliBaba Academy\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:57:05.7Z",
+              "EditorCaption": ""
             }
           ]
         }

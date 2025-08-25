@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Programming\\MVC\\MVC Projects\\Simple Car Store Project\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|d:\\programming\\mvc\\mvc projects\\simple car store project\\simplecarstore\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|solutionrelative:simplecarstore\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|d:\\programming\\mvc\\mvc projects\\simple car store project\\simplecarstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|solutionrelative:simplecarstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|d:\\programming\\mvc\\mvc projects\\simple car store project\\simplecarstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C72149E-86C3-4E3D-9753-9965ADA09DE0}|SimpleCarStore\\SimpleCarStore.csproj|solutionrelative:simplecarstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +39,45 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Programming\\MVC\\MVC Projects\\Simple Car Store Project\\SimpleCarStore\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SimpleCarStore\\Models\\AppDbContext.cs",
+              "ToolTip": "D:\\Programming\\MVC\\MVC Projects\\Simple Car Store Project\\SimpleCarStore\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "SimpleCarStore\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T21:18:08.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Programming\\MVC\\MVC Projects\\Simple Car Store Project\\SimpleCarStore\\appsettings.json",
+              "RelativeDocumentMoniker": "SimpleCarStore\\appsettings.json",
+              "ToolTip": "D:\\Programming\\MVC\\MVC Projects\\Simple Car Store Project\\SimpleCarStore\\appsettings.json",
+              "RelativeToolTip": "SimpleCarStore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-23T21:18:02.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\MVC\\MVC Projects\\Simple Car Store Project\\SimpleCarStore\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleCarStore\\Program.cs",
+              "ToolTip": "D:\\Programming\\MVC\\MVC Projects\\Simple Car Store Project\\SimpleCarStore\\Program.cs",
+              "RelativeToolTip": "SimpleCarStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T21:17:55.549Z",
+              "EditorCaption": ""
             }
           ]
         }
